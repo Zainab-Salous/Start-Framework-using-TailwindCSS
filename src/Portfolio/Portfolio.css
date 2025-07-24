@@ -1,0 +1,36 @@
+h2{
+    color: #2c3e50;
+}
+
+.line{
+        height: 4px;
+    width: 80px;
+    color: #2c3e50;
+    background-color: #2c3e50;
+}
+
+.portfolio-item{
+    overflow: hidden;
+   
+}
+.portfolio-item-image{
+    border-radius: .5rem;
+
+}
+
+.portfolio-item-icon{
+    background-color: #1abc9c;
+    font-size: 2rem;
+    color: #fff;
+    opacity: 0;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+    
+   
+    
+}
+
+.portfolio-item-icon:hover{
+    opacity: 0.8;
+}

@@ -1,0 +1,37 @@
+.custom-navbar{
+    background-color: #2c3e50;
+}
+.navbar-brand{
+    color: white;
+    font-weight: bold;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+
+.navbar-brand:hover{
+    color: white;
+    cursor: pointer;
+}
+.navbar-brand:focus{
+     color: white;
+    cursor: pointer;
+}
+
+.nav-link{
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.nav-link:hover{
+    color: white;
+    cursor: pointer;
+}
+
+.nav-item .nav-link.active{
+    color: white;
+    background-color: #1abc9c;
+    border-radius: 5px;
+    padding: 10px 15px;
+}
